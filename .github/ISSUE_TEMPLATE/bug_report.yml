@@ -1,0 +1,42 @@
+name: Bug report
+description: Report a bug in Swar documentation or future software releases.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting an issue. Note that Swar is currently in its **pre-development / documentation** phase.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Documentation
+        - Broken link
+        - CLI (future)
+        - Web (future)
+        - Desktop (future)
+        - Android (future)
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue clearly, including the file path or URL if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to see or happen?
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment (if applicable)
+      description: OS, browser, screen reader, or device details.

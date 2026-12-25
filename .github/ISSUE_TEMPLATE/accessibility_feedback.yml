@@ -1,0 +1,40 @@
+name: Accessibility feedback
+description: Share accessibility barriers, screen-reader issues, or audio-description quality feedback (first-class priority).
+title: "[A11y]: "
+labels: ["accessibility"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Accessibility feedback is a **first-class priority** for Swar. Thank you for helping make video accessibility better.
+  - type: dropdown
+    id: category
+    attributes:
+      label: Feedback category
+      options:
+        - Screen reader usability
+        - Keyboard-only navigation
+        - Audio description wording or accuracy
+        - Timing / speech overlap / pacing
+        - Language or voice clarity (e.g., English, Hindi)
+        - Documentation accessibility
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Describe the barrier or feedback
+      description: What made something hard to understand, navigate, or use?
+    validations:
+      required: true
+  - type: textarea
+    id: assistive_tech
+    attributes:
+      label: Assistive technology & environment
+      description: Optional — e.g., NVDA, JAWS, VoiceOver, TalkBack, browser, OS.
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested improvement
+      description: Optional — how would you prefer this to work?

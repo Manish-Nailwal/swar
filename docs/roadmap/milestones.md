@@ -1,0 +1,10 @@
+# Milestones
+
+| Milestone | Objective | Scope & Deliverables | Dependencies | Acceptance / Testing & Exit Conditions |
+| --- | --- | --- | --- | --- |
+| **M0: Feasibility** *(Week 1)* | Validate whether small local models describe video well enough. | 10 MTG-AD clips, 3 small models + 1 paid reference, hallucination inspection, competitor test, license checks. | Documentation approved | Decision made to proceed, pivot to BYO-first, or pause; owner approval recorded. |
+| **M1: Core & CLI** *(4–31 Jan 2027, tentative)* | Prove end-to-end pipeline in the fastest form. | Shared core (gap finding, prompting, fitting, timing, exports), CLI single/batch/draft/render, FFmpeg integration. | M0 passed | New user describes a 5-min video from README (Win/macOS/Linux); **3 blind testers** find descriptions helpful on ≥ 7/10 videos. |
+| **M2: Web Beta** *(1–28 Feb 2027, tentative)* | Launch zero-install browser-local editor. | Static site on Cloudflare Pages, WebGPU check, model download consent, accessible editor, 4 exports. | M1 exit gate passed | **Blind tester finishes all 5 steps unaided** with screen reader; ≥ 20 users try beta. |
+| **M3: Quality & v1.0** *(1 Mar – 4 Apr 2027, tentative)* | Harden quality, Hindi support, and docs ahead of v1.0. | Full MTG-AD benchmark report, Hindi voice/text native check (hold back if weak), bug fixes, public docs. | M2 exit gate passed | Proposed evaluation targets met (or gaps disclosed); zero known data-loss bugs; model licenses verified. |
+| **M4: Desktop** *(5 Apr – 16 May 2027, tentative)* | Support long videos, folders, and offline workflows. | Tauri shell reusing web UI, Windows first then macOS/Linux, folder batching. | M3 released + ≥ 100 monthly active web/CLI users | **2-hour video completes without crashing** on ordinary laptop; signing strategy decided. |
+| **M5: Android** *(17 May – 11 Jul 2027, tentative)* | Enable mobile share-to-Swar workflow. | Share intent, LiteRT-LM on-device candidate, fallback for low-RAM phones, GitHub/F-Droid distribution. | M4 stable | 1-min clip described on **2 mid-range phones** in time testers accept. |

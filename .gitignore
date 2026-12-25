@@ -1,0 +1,45 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs and temporary files
+*.log
+*.tmp
+tmp/
+temp/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Future build/dependency artifacts (none present during documentation phase)
+node_modules/
+dist/
+build/
+.cache/
+__pycache__/
+*.pyc
+target/
+
+# Local media and model weights (never commit large binaries or user videos)
+*.mp4
+*.mkv
+*.mov
+*.webm
+*.wav
+*.mp3
+*.onnx
+*.safetensors
+*.gguf
+*.bin
+models/

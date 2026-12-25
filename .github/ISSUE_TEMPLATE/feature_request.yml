@@ -1,0 +1,41 @@
+name: Feature request
+description: Propose a new capability, requirement, or improvement for Swar.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before proposing a feature, please check [`docs/product/scope-and-non-goals.md`](https://github.com/Manish-Nailwal/swar/blob/main/docs/product/scope-and-non-goals.md).
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem statement
+      description: What user or accessibility problem does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the behavior, workflow, or documentation change you propose.
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Target platform
+      options:
+        - Shared core / All platforms
+        - CLI
+        - Web
+        - Desktop
+        - Android
+        - Documentation / Governance
+    validations:
+      required: true
+  - type: textarea
+    id: accessibility_impact
+    attributes:
+      label: Accessibility impact
+      description: How does this affect blind or visually impaired users, screen readers, or keyboard navigation?

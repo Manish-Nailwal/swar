@@ -1,0 +1,22 @@
+title: "RFC: [Short title]"
+labels: ["rfc"]
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: What decision or question should Swar address?
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: Options considered
+      description: List candidate approaches and trade-offs (accessibility, privacy, licensing, feasibility).
+    validations:
+      required: true
+  - type: textarea
+    id: recommendation
+    attributes:
+      label: Recommendation & open questions
+      description: Which option do you favor, and what needs to be validated before approval?

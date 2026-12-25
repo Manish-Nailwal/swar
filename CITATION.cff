@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Swar"
+message: "Swar is currently in pre-development. If you reference this project specification or documentation, please cite it as below."
+type: software
+authors:
+  - family-names: "Nailwal"
+    given-names: "Manish"
+repository-code: "https://github.com/Manish-Nailwal/swar"
+url: "https://getswar.com"
+abstract: "An open-source, local-first AI audio-description tool designed to make visual video content accessible to blind and visually impaired people."
+keywords:
+  - accessibility
+  - audio-description
+  - blind-accessibility
+  - local-first-ai
+  - open-source
+  - video-accessibility
+license: Apache-2.0
