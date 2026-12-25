@@ -37,5 +37,6 @@ Build a reliable, community-maintained accessibility foundation where:
 - Blind viewers can independently describe personal videos sent to them.
 - Indian languages (starting with Hindi, subject to voice quality validation) and additional languages can be added through open adapters.
 - Public accuracy reporting pushes open-source audio description forward transparently.
+- Over the long term (far beyond v1.0), explore **real-time assistive vision** — from phone cameras to lightweight camera-equipped smart glasses — to describe live surroundings, assist with situational awareness, and (only with strict privacy, consent, and safety reviews) explore optional on-device features such as recognizing consenting known faces. See [Future Directions](../roadmap/future-directions.md).
 
 > **Status:** Pre-development. No prototype or working product exists yet.

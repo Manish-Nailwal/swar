@@ -28,3 +28,13 @@ These conceptual journeys define the intended experience once Swar is built.
 2. Reviews generated draft JSON files for quality and flags.
 3. Runs the render step after optional edits.
 4. Incorporates batch outputs into an archive pipeline.
+
+## Future Exploratory Use Case (Far Beyond v1.0)
+
+### 5. Real-Time Everyday Vision via Camera or Smart Glasses
+> *Long-term vision only — not part of v1.0 or near-term milestones. See [Future Directions](../roadmap/future-directions.md).*
+
+1. A blind or visually impaired user wears lightweight camera-equipped glasses (or uses a phone camera) running a future low-latency, local-first Swar model.
+2. Swar describes live surroundings concisely — objects, doorways, text, signs, and room layout — directly in audio.
+3. In the long term, with rigorous safety validation, it aims to assist situational awareness and navigation alongside primary mobility aids (white cane / guide dog).
+4. Only with explicit opt-in, on-device-only storage, consent, and legal/privacy review could a future version notify the user when a consenting known person is nearby.
